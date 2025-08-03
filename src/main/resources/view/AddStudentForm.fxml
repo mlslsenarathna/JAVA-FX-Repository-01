@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXRadioButton?>
+<?import com.jfoenix.controls.JFXTextArea?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane prefHeight="400.0" prefWidth="643.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.AddStudentController">
+   <children>
+      <Label layoutX="165.0" layoutY="14.0" prefHeight="35.0" prefWidth="269.0" text="Add Customer Form" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="39.0" layoutY="68.0" prefHeight="35.0" prefWidth="98.0" text="Student-Id" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="82.0" layoutY="128.0" prefHeight="35.0" prefWidth="166.0" text="Full-Name" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="99.0" layoutY="182.0" prefHeight="35.0" prefWidth="132.0" text="E-mail" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="99.0" layoutY="227.0" prefHeight="35.0" prefWidth="98.0" text="Gender" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="99.0" layoutY="275.0" prefHeight="35.0" prefWidth="98.0" text="Course" textFill="#0e00ac">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <JFXTextArea fx:id="txtStudentName" layoutX="186.0" layoutY="102.0" prefHeight="35.0" prefWidth="383.0">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </JFXTextArea>
+      <JFXTextArea fx:id="txtStudentEmail" layoutX="186.0" layoutY="154.0" prefHeight="35.0" prefWidth="383.0">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </JFXTextArea>
+      <JFXRadioButton fx:id="rdbMale" layoutX="205.0" layoutY="236.0" onAction="#isMaleSelected" prefHeight="20.0" prefWidth="68.0" text="Male">
+         <selectedColor>
+            <Color red="0.023391813039779663" green="0.023391813039779663" blue="0.6315789222717285" />
+         </selectedColor>
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </JFXRadioButton>
+      <JFXRadioButton fx:id="rdbFemale" layoutX="310.0" layoutY="236.0" onAction="#isFemaleSelected" prefHeight="20.0" prefWidth="89.0" text="Female">
+         <selectedColor>
+            <Color red="0.023391813039779663" green="0.023391813039779663" blue="0.6315789222717285" />
+         </selectedColor>
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </JFXRadioButton>
+      <JFXComboBox fx:id="cmdCourse" layoutX="220.0" layoutY="280.0" prefHeight="26.0" prefWidth="211.0">
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </JFXComboBox>
+      <TextField fx:id="txtStudentId" editable="false" layoutX="137.0" layoutY="62.0" prefHeight="40.0" prefWidth="111.0" style="-fx-background-color: gray;">
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnSubmit" layoutX="205.0" layoutY="330.0" mnemonicParsing="false" onAction="#btnSubmit" text="Submit" textFill="#2d11cc">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnReset" layoutX="300.0" layoutY="330.0" mnemonicParsing="false" onAction="#btnReset" text="Reset" textFill="#2d11cc">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnVeiwDetails" layoutX="393.0" layoutY="330.0" mnemonicParsing="false" onAction="#btnVeiwDetails" text="Veiw-Details" textFill="#2d11cc">
+         <font>
+            <Font name="System Bold Italic" size="18.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>
